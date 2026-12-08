@@ -187,10 +187,7 @@ section{
     margin-bottom: 20px;
 }
 
-.video{
-    max-width: 960px;
-    
-}
+
 .video iframe{
     display: block;
     width: 100%;
